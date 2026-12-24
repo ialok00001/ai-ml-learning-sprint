@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Data and model artefacts
+data/
+datasets/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.onnx
+
+# Experiment outputs (keep selected plots/reports intentionally)
+outputs/
+mlruns/
+wandb/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
