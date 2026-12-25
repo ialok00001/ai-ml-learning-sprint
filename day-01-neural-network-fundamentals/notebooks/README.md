@@ -1,3 +1,3 @@
-# Directory notes
+# Notebooks notes
 
-Add notebooks, reusable code, selected figures or experiment reports here. Remove this file once the directory contains tracked files.
+This contains the main python notebook for this experiment. Depending codes can be found in the `src` folder.

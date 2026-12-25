@@ -1,3 +1,3 @@
-# Directory notes
+# Source notes
 
-Add notebooks, reusable code, selected figures or experiment reports here. Remove this file once the directory contains tracked files.
+This contains the depending source codes, which are eventually used by notebooks.
