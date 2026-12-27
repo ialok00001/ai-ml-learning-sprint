@@ -3,6 +3,12 @@
 **Date:** 1 January 2027  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+1. Choose one question and write it at the top of `notebooks/day09_representation_analysis.ipynb`.
+2. Complete `src/activations.py` and `src/probes.py`.
+3. Run the controls before interpreting anything.
+
 ## Learning objectives
 - Explore learned representations and intermediate activations.
 - Understand linear probes, representation similarity and attribution at an introductory level.
@@ -19,13 +25,15 @@ Possible investigations:
 
 Choose one narrow question rather than attempting all of them.
 
-## Suggested contents
+## Files
 ```text
 day-09-interpretability-and-model-behaviour/
 ├── README.md
 ├── notebooks/
 │   └── day09_representation_analysis.ipynb
 ├── src/
+│   ├── activations.py
+│   └── probes.py
 ├── figures/
 └── reports/
     └── interpretability_study.md
@@ -45,7 +53,7 @@ day-09-interpretability-and-model-behaviour/
 ## Resources
 - [Transformer Circuits](https://transformer-circuits.pub/)
 - [Distill](https://distill.pub/)
-- [A Mathematical Framework for Transformer Circuits](https://arxiv.org/abs/2209.01188)
+- [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html)
 
 ## Completion checklist
 - [ ] Research question selected

@@ -3,6 +3,12 @@
 **Date:** 26 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+1. Start with `notebooks/day03_attention_from_scratch.ipynb`.
+2. Complete `src/attention.py` until its tests pass: `pytest day-03-transformers-under-the-hood`.
+3. Continue with `notebooks/day03_positional_encoding.ipynb` and `src/positional.py`.
+
 ## Learning objectives
 - Understand Query, Key and Value projections and scaled dot-product attention.
 - Understand multi-head attention, causal masks and positional information.
@@ -15,7 +21,7 @@
 4. Compare sinusoidal and learned positional embeddings; optionally explore RoPE.
 5. Vary head count while keeping total embedding dimension fixed.
 
-## Suggested contents
+## Files
 ```text
 day-03-transformers-under-the-hood/
 ├── README.md
@@ -23,6 +29,11 @@ day-03-transformers-under-the-hood/
 │   ├── day03_attention_from_scratch.ipynb
 │   └── day03_positional_encoding.ipynb
 ├── src/
+│   ├── attention.py
+│   └── positional.py
+├── tests/
+│   ├── test_attention.py
+│   └── test_positional.py
 ├── figures/
 └── reports/
     └── transformer_ablations.md

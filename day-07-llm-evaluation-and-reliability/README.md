@@ -3,6 +3,12 @@
 **Date:** 30 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+1. Write the questions in `evals/questions.jsonl` and complete `evals/rubric.md`.
+2. Complete `src/evaluation.py`: `pytest day-07-llm-evaluation-and-reliability`.
+3. Label a sample by hand, then compare it with the judge in the notebook.
+
 ## Learning objectives
 - Design evaluation datasets and reliable test procedures.
 - Understand retrieval metrics, answer correctness, faithfulness and relevance.
@@ -20,7 +26,7 @@ Create an error taxonomy, for example:
 - Ambiguous question.
 - Correct refusal or insufficient evidence.
 
-## Suggested contents
+## Files
 ```text
 day-07-llm-evaluation-and-reliability/
 ├── README.md
@@ -30,6 +36,9 @@ day-07-llm-evaluation-and-reliability/
 ├── notebooks/
 │   └── day07_evaluation_analysis.ipynb
 ├── src/
+│   └── evaluation.py
+├── tests/
+│   └── test_evaluation.py
 ├── results/
 └── reports/
     └── evaluation_report.md

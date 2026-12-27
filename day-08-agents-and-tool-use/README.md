@@ -3,6 +3,14 @@
 **Date:** 31 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+Extra packages for today: `pip install pydantic`
+
+1. Complete `src/schemas.py`, then `src/tools.py`: `pytest day-08-agents-and-tool-use`.
+2. Do one tool call by hand in the notebook, then write the loop in `src/agent.py`.
+3. Try to break it, and record what happens in the report.
+
 ## Learning objectives
 - Understand tool/function calling and structured outputs.
 - Build a controlled agent loop with explicit state.
@@ -18,17 +26,18 @@ Build a single-agent research assistant over a predefined paper/document collect
 
 Use explicit tool schemas, bounded iterations and no unrestricted shell or filesystem access.
 
-## Suggested contents
+## Files
 ```text
 day-08-agents-and-tool-use/
 ├── README.md
 ├── notebooks/
 │   └── day08_tool_calling.ipynb
 ├── src/
+│   ├── schemas.py
 │   ├── tools.py
-│   ├── agent.py
-│   └── schemas.py
+│   └── agent.py
 ├── tests/
+│   └── test_tools.py
 └── reports/
     └── agent_reliability.md
 ```

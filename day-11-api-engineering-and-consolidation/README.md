@@ -3,6 +3,15 @@
 **Date:** 3 January 2027  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+Extra packages for today: `pip install fastapi uvicorn httpx`
+
+1. Start the app: `cd day-11-api-engineering-and-consolidation && uvicorn app.main:app --reload`. `/health` already works.
+2. Connect the Day 6 pipeline in `app/services.py`.
+3. Add error handling and logging in `app/main.py`: `pytest day-11-api-engineering-and-consolidation`.
+4. Write `reports/sprint_retrospective.md`.
+
 ## Learning objectives
 - Expose an ML/LLM workflow through a clean API.
 - Understand request validation, error handling, logging and latency measurement.
@@ -18,7 +27,7 @@ Suggested endpoints:
 
 The query response should include the answer, retrieved source references and basic timing metadata. Keep the model and retrieval configuration explicit.
 
-## Suggested contents
+## Files
 ```text
 day-11-api-engineering-and-consolidation/
 ├── README.md
@@ -26,8 +35,10 @@ day-11-api-engineering-and-consolidation/
 │   ├── main.py
 │   ├── schemas.py
 │   └── services.py
-├── tests/
 ├── configs/
+│   └── app.yaml
+├── tests/
+│   └── test_api.py
 └── reports/
     └── sprint_retrospective.md
 ```

@@ -1,0 +1,4 @@
+# Day 11 service settings. Keep secrets in .env, never here.
+rag_config: ../day-06-retrieval-augmented-generation/configs/rag.yaml
+ollama_url: http://localhost:11434
+request_timeout_s: 60

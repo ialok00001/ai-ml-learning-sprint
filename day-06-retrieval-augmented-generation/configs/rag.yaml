@@ -1,0 +1,9 @@
+# Day 06 baseline. Change one thing at a time from here.
+seed: 42
+corpus:  # TODO: path to the documents
+chunking: {method: fixed, size: 800, overlap: 100}
+retrieval: {method: bm25, top_k: 4, rerank: false}
+generation:
+  model:  # TODO: a name shown by `ollama list`
+  temperature: 0.0
+  max_tokens: 256

@@ -3,6 +3,12 @@
 **Date:** 29 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+1. Set the corpus and model in `configs/rag.yaml`.
+2. Complete `src/ingest.py`, `src/retrieve.py` and `src/generate.py`, in that order. Retrieval reuses Day 5.
+3. Run the ablations in the notebook, one change at a time.
+
 ## Learning objectives
 - Understand the RAG pipeline from ingestion to grounded generation.
 - Explore chunking, retrieval depth, context construction and reranking.
@@ -19,17 +25,18 @@ Compare:
 
 Prepare a small question set with reference answers and supporting passages.
 
-## Suggested contents
+## Files
 ```text
 day-06-retrieval-augmented-generation/
 ├── README.md
+├── configs/
+│   └── rag.yaml
 ├── notebooks/
 │   └── day06_rag_pipeline.ipynb
 ├── src/
 │   ├── ingest.py
 │   ├── retrieve.py
 │   └── generate.py
-├── configs/
 ├── results/
 └── reports/
     └── rag_experiment.md

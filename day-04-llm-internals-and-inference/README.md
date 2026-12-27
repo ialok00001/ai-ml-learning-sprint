@@ -3,6 +3,15 @@
 **Date:** 27 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+Extra packages for today: `pip install transformers`
+
+1. Work through tokenization, sampling and the KV cache in `notebooks/day04_inference_benchmark.ipynb`.
+2. Replace the example in `prompts/benchmark_prompts.jsonl` with your fixed prompts.
+3. Complete `run_once` and `warm_up` in `scripts/benchmark_ollama.py`, then run it with Ollama running.
+4. Return to the notebook to analyse `results/benchmark.csv`.
+
 ## Learning objectives
 - Understand tokenization, next-token prediction and sampling.
 - Distinguish prefill from autoregressive decoding.
@@ -19,12 +28,14 @@ Record:
 - Peak memory or system memory observations.
 - Output quality on a small fixed prompt set.
 
-## Suggested contents
+## Files
 ```text
 day-04-llm-internals-and-inference/
 ├── README.md
 ├── notebooks/
 │   └── day04_inference_benchmark.ipynb
+├── prompts/
+│   └── benchmark_prompts.jsonl
 ├── scripts/
 │   └── benchmark_ollama.py
 ├── results/

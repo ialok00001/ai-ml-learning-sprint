@@ -3,6 +3,12 @@
 **Date:** 25 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+1. Open `notebooks/day02_optimization_ablations.ipynb` and write down your hypothesis.
+2. Complete `src/models.py`, then `src/diagnostics.py`.
+3. Run the three ablations and fill in the report.
+
 ## Learning objectives
 - Understand backpropagation and gradient flow more deeply.
 - Study initialization, activation functions and normalization.
@@ -15,12 +21,15 @@
 4. Inspect gradient norms and activation distributions.
 5. Compare training and validation behaviour.
 
-## Suggested contents
+## Files
 ```text
 day-02-optimization-and-generalization/
 ├── README.md
 ├── notebooks/
 │   └── day02_optimization_ablations.ipynb
+├── src/
+│   ├── models.py         # MLP with configurable activation, init and norm
+│   └── diagnostics.py    # gradient norms and activations
 ├── figures/
 └── reports/
     └── optimization_ablations.md

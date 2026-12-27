@@ -3,6 +3,14 @@
 **Date:** 28 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+Extra packages for today: `pip install sentence-transformers`
+
+1. Collect the corpus and queries, and describe them in `data/README.md`.
+2. Complete `src/metrics.py` first: `pytest day-05-embeddings-and-retrieval`.
+3. Complete `src/retrievers.py` and compare the methods in the notebook.
+
 ## Learning objectives
 - Understand sparse and dense representations.
 - Compare TF-IDF, BM25 and embedding-based retrieval.
@@ -19,16 +27,21 @@ Compare:
 
 Measure Precision@K, Recall@K and Mean Reciprocal Rank (MRR).
 
-## Suggested contents
+## Files
 ```text
 day-05-embeddings-and-retrieval/
 ├── README.md
 ├── data/
 │   └── README.md
+├── configs/
+│   └── retrieval.yaml
 ├── notebooks/
 │   └── day05_retrieval_comparison.ipynb
 ├── src/
-├── configs/
+│   ├── retrievers.py
+│   └── metrics.py
+├── tests/
+│   └── test_metrics.py
 ├── results/
 └── reports/
     └── retrieval_benchmark.md

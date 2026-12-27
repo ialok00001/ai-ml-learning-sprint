@@ -1,0 +1,15 @@
+# Day 10 LoRA run. Fill in the blanks before running.
+seed: 42
+base_model:  # TODO: small model identifier, and check its licence
+data_dir: data
+output_dir: outputs/adapter  # ignored by Git
+lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.05
+  target_modules:  # TODO: depends on the model
+training:
+  learning_rate: 0.0002
+  batch_size: 4
+  max_steps: 200
+  max_length: 512
