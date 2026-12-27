@@ -32,6 +32,7 @@ checkpoints/
 outputs/
 mlruns/
 wandb/
+**/results/runs/
 
 # Secrets
 .env

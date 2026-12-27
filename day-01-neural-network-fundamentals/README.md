@@ -5,8 +5,10 @@
 
 ## Start here
 
-1. Your main experiment is done in `notebooks/day01_neural_network_fundamentals.ipynb`. New exercises **A–G** at the end cover the open checklist items.
+1. Read or rerun `notebooks/day01_neural_network_fundamentals.ipynb`. Every comparison uses the validation set; the test set is loaded once, in section 9.
 2. Write up the results in `reports/optimizer_comparison.md`.
+
+Finished runs are saved in `results/runs/` and reused. Delete that folder after changing the model, data or training code.
 
 ## Learning objectives
 - Understand tensors, autograd and computation graphs.
@@ -16,7 +18,7 @@
 ## Main experiment
 Train an MLP on Fashion-MNIST (784 → 256 → 128 → 10) using cross-entropy loss. Compare SGD, SGD with momentum and Adam from the same initial weights.
 
-## Suggested contents
+## Files
 ```text
 day-01-neural-network-fundamentals/
 ├── README.md
@@ -24,6 +26,9 @@ day-01-neural-network-fundamentals/
 │   └── day01_neural_network_fundamentals.ipynb
 ├── src/
 │   └── training.py
+├── results/
+│   ├── learning_rate.csv
+│   └── runs/              # one JSON file per training run (not in Git)
 ├── figures/
 └── reports/
     └── optimizer_comparison.md
