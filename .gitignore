@@ -16,7 +16,8 @@ env/
 .idea/
 
 # Data and model artefacts
-data/
+**/data/*
+!**/data/README.md
 datasets/
 models/
 checkpoints/

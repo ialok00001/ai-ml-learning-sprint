@@ -41,6 +41,22 @@ This is a foundation-building sprint, not a claim of mastery. The longer-term go
 
 See each `day-XX-.../README.md` for the day's learning objectives, suggested workflow, experiments, and deliverables.
 
+## How to work through a day
+
+1. Open the day's `README.md` and follow **Start here**.
+2. Open its notebook and write your hypothesis before running anything.
+3. Complete the functions marked `NotImplementedError` in `src/` (or `scripts/`, `app/`), then uncomment the matching notebook lines.
+4. Where the day has tests, run them from the repository root:
+
+   ```bash
+   pytest day-03-transformers-under-the-hood
+   ```
+
+   *Skipped* means still to do (or a package is missing), *failed* means written but not right yet, *passed* means done.
+5. Write the report in `reports/`, then update the session log and the checklists.
+
+The skeletons contain structure, hints and checks, but no solutions and no results.
+
 ## Repository layout
 
 ```text
@@ -49,11 +65,14 @@ ai-ml-learning-sprint/
 ├── CONTRIBUTING.md
 ├── .gitignore
 ├── requirements.txt
+├── conftest.py, pytest.ini      # test setup
+├── common/                      # shared helpers: seeds, device, saving
 ├── notes/
 │   ├── glossary.md
 │   ├── papers-and-resources.md
 │   └── weekly-review.md
 ├── templates/
+│   ├── experiment-notebook.ipynb
 │   ├── experiment-report.md
 │   └── paper-reading-notes.md
 ├── day-01-neural-network-fundamentals/
@@ -71,6 +90,17 @@ ai-ml-learning-sprint/
     ├── neural-network-behaviour-lab/
     └── local-research-assistant/
 ```
+
+Inside a day (each day has only the folders it needs):
+
+| Folder | Contents |
+|---|---|
+| `notebooks/` | Experiments and explanations |
+| `src/`, `scripts/`, `app/` | Reusable functions, command-line programs, the API |
+| `tests/` | Checks for your implementations |
+| `configs/`, `prompts/`, `evals/` | Inputs that define an experiment |
+| `data/` | Datasets, ignored by Git except for the `README.md` |
+| `results/`, `figures/`, `reports/` | Measurements, plots and write-ups |
 
 ## Suggested environment
 
@@ -122,17 +152,17 @@ Keep a fair comparison: control variables that are not being studied, use valida
 
 Update the checklist as you complete each day:
 
-- [ ] Day 01 — Neural-network fundamentals
-- [ ] Day 02 — Optimization and generalization
-- [ ] Day 03 — Transformers
-- [ ] Day 04 — LLM inference
-- [ ] Day 05 — Embeddings and retrieval
-- [ ] Day 06 — RAG
-- [ ] Day 07 — Evaluation
-- [ ] Day 08 — Agents and tool use
-- [ ] Day 09 — Interpretability
-- [ ] Day 10 — Fine-tuning
-- [ ] Day 11 — API engineering and consolidation
+- [ ] [Day 01 — Neural-network fundamentals](day-01-neural-network-fundamentals/README.md)
+- [ ] [Day 02 — Optimization and generalization](day-02-optimization-and-generalization/README.md)
+- [ ] [Day 03 — Transformers](day-03-transformers-under-the-hood/README.md)
+- [ ] [Day 04 — LLM inference](day-04-llm-internals-and-inference/README.md)
+- [ ] [Day 05 — Embeddings and retrieval](day-05-embeddings-and-retrieval/README.md)
+- [ ] [Day 06 — RAG](day-06-retrieval-augmented-generation/README.md)
+- [ ] [Day 07 — Evaluation](day-07-llm-evaluation-and-reliability/README.md)
+- [ ] [Day 08 — Agents and tool use](day-08-agents-and-tool-use/README.md)
+- [ ] [Day 09 — Interpretability](day-09-interpretability-and-model-behaviour/README.md)
+- [ ] [Day 10 — Fine-tuning](day-10-fine-tuning-and-adaptation/README.md)
+- [ ] [Day 11 — API engineering and consolidation](day-11-api-engineering-and-consolidation/README.md)
 
 ## Final outcome
 

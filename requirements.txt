@@ -9,18 +9,13 @@ jupyter==1.1.1
 ipykernel==7.4.0
 tqdm==4.70.2
 seaborn==0.13.2
+pytest==9.2.0
+pyyaml==6.0.5
 
-# Days 4–10: install as needed
-# transformers
-# datasets
-# sentence-transformers
-# faiss-cpu
-# peft
-# accelerate
-# ragas
-# fastapi
-# uvicorn
-# pydantic
-# langgraph
-# mlx
-# mlx-lm
+# Install the rest only when a day needs it.
+# Day 04: transformers
+# Day 05: sentence-transformers (optional: faiss-cpu)
+# Day 07: ragas (optional)
+# Day 08: pydantic (optional: langgraph)
+# Day 10: transformers datasets peft accelerate (or, on Apple Silicon: mlx mlx-lm)
+# Day 11: fastapi uvicorn httpx

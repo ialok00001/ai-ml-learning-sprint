@@ -4,7 +4,7 @@ This is a personal learning and experimentation repository. The goal is clarity 
 
 ## Naming
 
-- Notebooks: `01_topic_name.ipynb`
+- Notebooks: `day01_topic_name.ipynb` (start from `templates/experiment-notebook.ipynb`)
 - Python modules: `src/module_name.py`
 - Figures: `figures/figure_description.png`
 - Reports: `reports/experiment_name.md`
@@ -20,6 +20,11 @@ This is a personal learning and experimentation repository. The goal is clarity 
 - [ ] Results are actual measurements, not placeholders.
 - [ ] Limitations and follow-up questions are recorded.
 - [ ] No secrets, credentials, private data, datasets or model weights are committed.
+
+## Shared code
+
+- `common/` holds plumbing that every day needs. Learning code stays in the day's own `src/`.
+- To reuse a file from another day: `load_day_module(1, "src/training.py")` from `common`.
 
 ## Notebook hygiene
 
