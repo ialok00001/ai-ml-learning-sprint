@@ -3,6 +3,11 @@
 **Date:** 24 December 2026  
 **Sprint:** 24 December 2026 – 3 January 2027
 
+## Start here
+
+1. Your main experiment is done in `notebooks/day01_neural_network_fundamentals.ipynb`. New exercises **A–G** at the end cover the open checklist items.
+2. Write up the results in `reports/optimizer_comparison.md`.
+
 ## Learning objectives
 - Understand tensors, autograd and computation graphs.
 - Explain forward propagation, loss, backpropagation and parameter updates.
